@@ -1,0 +1,12 @@
+{
+  "name": "string-tools",
+  "version": "1.0.0",
+  "description": "Lightweight Javascript utility library",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "keywords": [
+    "javascript", "strings", "utilities"
+  ],
+  "license": "MIT",
+  "author": "stringTools"
+}
